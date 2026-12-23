@@ -65,3 +65,7 @@ The example port is the default for `kobi-music serve`. Substitute the ready URL
 ## Upstream capabilities
 
 See [Kobi tools and model notes](UPSTREAM.md) for the hosted Workspace, separate model stages, and the difference between note confidence, learned drum velocity and staff dynamics.
+
+## License
+
+The original software and documentation authored for this repository are licensed under the [MIT License](LICENSE). Third-party code, dependencies, models, datasets, taxonomic data, images, media, tutorial materials, and other content retain their own licenses and are not relicensed by this notice. User content, private records, credentials and personal data are not included in this license grant. Upstream repositories, model weights, and dependencies retain their original terms; MIT applies only to original launcher, glue code and documentation.

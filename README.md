@@ -2,7 +2,7 @@
 
 ![Project preview](docs/project-preview.webp)
 
-實際 MIDI 量化結果，使用合成測試資料。
+Actual MIDI quantization results using synthetic test data.
 
 Independent local web UI, CLI and API using Dettato and Copista/Copisteria. Recordings, scores and outputs stay on your machine.
 
